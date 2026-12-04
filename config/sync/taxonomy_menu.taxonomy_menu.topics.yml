@@ -1,0 +1,16 @@
+uuid: 0e4c7085-f3cd-400e-baab-a64e99e5da5a
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+    - taxonomy.vocabulary.tags
+id: topics
+label: Topics
+vocabulary: tags
+menu: main
+expanded: false
+depth: 0
+menu_parent: 'main:views_view:views.content_topics.page_1'
+description_field_name: null
+use_term_weight_order: true

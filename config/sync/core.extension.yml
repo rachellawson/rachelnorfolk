@@ -78,6 +78,7 @@ module:
   system: 0
   tamper: 0
   taxonomy: 0
+  taxonomy_menu: 0
   text: 0
   token: 0
   tool: 0

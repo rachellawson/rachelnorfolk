@@ -44,6 +44,7 @@
         "drupal/redirect": "^1.6",
         "drupal/redis": "^1.4",
         "drupal/schema_metatag": "^3",
+        "drupal/taxonomy_menu": "^3.9",
         "drupal/upgrade_status": "^5.0",
         "drupal/xmlsitemap": "^2",
         "drush/drush": "^13",
