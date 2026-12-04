@@ -9,6 +9,10 @@ report-only:
       base: self
     img-src:
       base: self
+    script-src:
+      base: self
+      sources:
+        - 'https://embedr.flickr.com/assets/'
   reporting:
     plugin: none
 enforce:
