@@ -11,8 +11,6 @@ report-only:
       base: self
     script-src:
       base: self
-      sources:
-        - 'https://embedr.flickr.com/assets/'
   reporting:
     plugin: none
 enforce:
@@ -27,11 +25,14 @@ enforce:
       base: self
       sources:
         - tile.thunderforest.com
+        - live.staticflickr.com
         - 'data:'
     default-src:
       base: self
     object-src:
-      base: none
+      base: self
+      sources:
+        - embedr.flickr.com
     base-uri:
       base: self
     frame-ancestors:
