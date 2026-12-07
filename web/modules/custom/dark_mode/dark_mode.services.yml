@@ -1,5 +1,0 @@
-
-services:
-  Drupal\dark_mode\Hook\DarkModeHooks:
-    class: Drupal\dark_mode\Hook\DarkModeHooks
-    autowire: true
