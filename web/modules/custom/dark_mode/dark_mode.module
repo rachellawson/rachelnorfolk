@@ -8,16 +8,8 @@
 /**
  * Implements hook_page_attachments().
  */
-function dark_mode_page_attachments(array &$page) {
-  $page['#attached']['library'][] = 'dark_mode/dark_mode';
-  $page['#attached']['library'][] = 'dark_mode/login_buttons';
-
-  // Overly complicated check for the after pride post.
-  /** @var \Drupal\node\Entity\Node $node */
-  $node = \Drupal::routeMatch()->getParameter('node');
-  if ($node) {
-    if ($node->id() == 42) {
-      $page['#attached']['library'][] = 'dark_mode/grey-pride';
-    }
-  }
+#[\Drupal\Core\Hook\Attribute\LegacyHook]
+function dark_mode_page_attachments(array &$page)
+{
+    \Drupal::service(\Drupal\dark_mode\Hook\DarkModeHooks::class)->pageAttachments($page);
 }
