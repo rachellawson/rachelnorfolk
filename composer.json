@@ -51,11 +51,11 @@
         "platformsh/config-reader": "^3.0"
     },
     "require-dev": {
-        "drevops/behat-screenshot": "^3.0",
+        "drevops/behat-steps": "^4",
         "drupal/core-dev": "^11",
-        "drupal/drupal-extension": "^6.0",
         "drupal/stage_file_proxy": "^4.0",
-        "palantirnet/drupal-rector": "^1.0"
+        "lullabot/mink-selenium2-driver": "^1.7",
+        "palantirnet/drupal-rector": "^1.2"
     },
     "conflict": {
         "drupal/drupal": "*"
