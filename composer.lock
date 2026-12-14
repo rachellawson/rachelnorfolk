@@ -6866,11 +6866,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.7",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
-                "reference": "90c91c2498849ab8cc4e873864bbf1cb2bf6ea12",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -6926,7 +6926,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-19T10:31:11+00:00"
+            "time": "2026-12-04T09:27:29+00:00"
         },
         {
             "name": "phpstan/phpstan-deprecation-rules",
@@ -13829,16 +13829,16 @@
         },
         {
             "name": "palantirnet/drupal-rector",
-            "version": "1.2.1",
+            "version": "1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/palantirnet/drupal-rector.git",
-                "reference": "e0d5fa81ef5be6a0e359745121e22ff33108889d"
+                "reference": "96fbb75eac0012cf75e5b9c56754fb51b72ef7e3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/palantirnet/drupal-rector/zipball/e0d5fa81ef5be6a0e359745121e22ff33108889d",
-                "reference": "e0d5fa81ef5be6a0e359745121e22ff33108889d",
+                "url": "https://api.github.com/repos/palantirnet/drupal-rector/zipball/96fbb75eac0012cf75e5b9c56754fb51b72ef7e3",
+                "reference": "96fbb75eac0012cf75e5b9c56754fb51b72ef7e3",
                 "shasum": ""
             },
             "require": {
@@ -13850,7 +13850,7 @@
                 "palantirnet/drupal8-rector": "*"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.21.26",
+                "boundwize/structarmed": "^0.22.22",
                 "cweagans/composer-patches": "^2.0",
                 "friendsofphp/php-cs-fixer": "^3.95.1",
                 "php": "^8.2",
@@ -13909,9 +13909,9 @@
             ],
             "support": {
                 "issues": "https://github.com/palantirnet/drupal-rector/issues",
-                "source": "https://github.com/palantirnet/drupal-rector/tree/1.2.1"
+                "source": "https://github.com/palantirnet/drupal-rector/tree/1.3.0"
             },
-            "time": "2026-11-29T12:41:29+00:00"
+            "time": "2026-12-11T10:10:15+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -15239,25 +15239,27 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.2",
+            "version": "2.9.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "8a06053cae42915224f9357566162ccb1076001a"
+                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/8a06053cae42915224f9357566162ccb1076001a",
-                "reference": "8a06053cae42915224f9357566162ccb1076001a",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/ae2faa542579ec7945a22272b4c6d17104bcb3da",
+                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da",
                 "shasum": ""
             },
             "require": {
                 "php": "^7.4|^8.0",
-                "phpstan/phpstan": "^2.3.5"
+                "phpstan/phpstan": "^2.4"
             },
             "conflict": {
+                "driftingly/rector-laravel": "*",
                 "rector/rector-doctrine": "*",
                 "rector/rector-downgrade-php": "*",
+                "rector/rector-pest": "*",
                 "rector/rector-phpunit": "*",
                 "rector/rector-symfony": "*"
             },
@@ -15284,7 +15286,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.2"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.5"
             },
             "funding": [
                 {
@@ -15292,7 +15294,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T23:34:02+00:00"
+            "time": "2026-12-13T21:12:58+00:00"
         },
         {
             "name": "sebastian/cli-parser",
