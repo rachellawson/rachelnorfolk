@@ -10,7 +10,7 @@ dependencies:
   module:
     - metatag
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: AD_lefuYmjsKeH3OQApsyP_nLj6ZnGaALznLQSQ0Z_o
 id: node.page.default

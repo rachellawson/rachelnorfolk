@@ -84,6 +84,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_banner: true
   field_website: true
   member_for: true

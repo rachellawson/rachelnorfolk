@@ -15,7 +15,7 @@ dependencies:
     - image_widget_crop
     - metatag
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: 6VUXB1jTUjK5zjkfMa2Kd2WW4sFUlgfBlfJSx01qLpU
 id: node.article.default

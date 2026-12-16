@@ -8,7 +8,7 @@ dependencies:
     - field.storage.node.body
   module:
     - node
-    - text
+    - text_with_summary
     - user
 _core:
   default_config_hash: Xk6puCoRlHSJG8mU9Zg2iN4fbnzaw2dFolwMfpWxDSE
