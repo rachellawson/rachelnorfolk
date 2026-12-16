@@ -2,9 +2,12 @@ uuid: 9e999658-f1d7-4c5d-8caf-0cac6e8aa67d
 langcode: en
 status: true
 dependencies:
+  config:
+    - filter.format.basic_html
   module:
     - comment
     - file
+    - filter
     - media
     - search
     - system
@@ -22,4 +25,5 @@ permissions:
   - 'post comments'
   - 'search content'
   - 'skip comment approval'
+  - 'use text format basic_html'
   - 'view media'

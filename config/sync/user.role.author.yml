@@ -25,12 +25,14 @@ dependencies:
     - redirect
     - system
     - taxonomy
+    - update
     - xmlsitemap
 id: author
 label: Author
 weight: 3
 is_admin: null
 permissions:
+  - 'access administration pages'
   - 'access content overview'
   - 'access help pages'
   - 'access media overview'
@@ -97,3 +99,4 @@ permissions:
   - 'view own unpublished media'
   - 'view page revisions'
   - 'view the administration theme'
+  - 'view update notifications'

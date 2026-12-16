@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41e6fc2d2dcdb5e505ffa71fa508d233",
+    "content-hash": "33abfe4f17971007a05e57d6bfb97ae4",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -3507,72 +3507,6 @@
             "published-time": "2026-03-23T07:23:58+00:00"
         },
         {
-            "name": "drupal/tamper",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/tamper.git",
-                "reference": "8.x-1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/tamper-8.x-1.0.zip",
-                "reference": "8.x-1.0",
-                "shasum": "1e27ff4840c8ed3c72159f6f70dc28c3d5e62e74"
-            },
-            "require": {
-                "drupal/core": "^10.2 || ^11"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.0",
-                    "datestamp": "1783501702",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "ericgsmith",
-                    "homepage": "https://www.drupal.org/user/1649952"
-                },
-                {
-                    "name": "jamesdixon",
-                    "homepage": "https://www.drupal.org/user/762570"
-                },
-                {
-                    "name": "mandclu",
-                    "homepage": "https://www.drupal.org/user/52136"
-                },
-                {
-                    "name": "megachriz",
-                    "homepage": "https://www.drupal.org/user/654114"
-                },
-                {
-                    "name": "twistor",
-                    "homepage": "https://www.drupal.org/user/473738"
-                }
-            ],
-            "description": "Generic plugin to modify data.",
-            "homepage": "https://www.drupal.org/project/tamper",
-            "keywords": [
-                "Drupal",
-                "tamper"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/tamper",
-                "issues": "http://drupal.org/project/issues/tamper"
-            },
-            "published-time": "2026-07-08T09:08:03+00:00"
-        },
-        {
             "name": "drupal/taxonomy_menu",
             "version": "3.9.0",
             "source": {
@@ -3722,85 +3656,6 @@
                 "source": "https://git.drupalcode.org/project/token"
             },
             "published-time": "2026-10-30T10:26:03+00:00"
-        },
-        {
-            "name": "drupal/tool",
-            "version": "1.0.0-rc1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/tool.git",
-                "reference": "1.0.0-rc1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/tool-1.0.0-rc1.zip",
-                "reference": "1.0.0-rc1",
-                "shasum": "8ec946573e122996429aacf2360330f0ac75b547"
-            },
-            "require": {
-                "drupal/core": "^10.5 || ^11",
-                "php": ">=8.2"
-            },
-            "require-dev": {
-                "drupal/ai": "^1.2.16",
-                "drupal/ai_agents": "^1.2"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.0-rc1",
-                    "datestamp": "1797438145",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "RC releases are not covered by Drupal security advisories."
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "ajits",
-                    "homepage": "https://www.drupal.org/user/981944"
-                },
-                {
-                    "name": "b_sharpe",
-                    "homepage": "https://www.drupal.org/user/2512258"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                },
-                {
-                    "name": "marcus_johansson",
-                    "homepage": "https://www.drupal.org/user/385947"
-                },
-                {
-                    "name": "mglaman",
-                    "homepage": "https://www.drupal.org/user/2416470"
-                },
-                {
-                    "name": "michaellander",
-                    "homepage": "https://www.drupal.org/user/636494"
-                },
-                {
-                    "name": "yautja_cetanu",
-                    "homepage": "https://www.drupal.org/user/626050"
-                }
-            ],
-            "description": "Provides a tool plugin for creating well defined actions.",
-            "homepage": "https://www.drupal.org/project/tool",
-            "keywords": [
-                "Actively maintained",
-                "Administration tools"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/tool",
-                "issues": "https://drupal.org/project/issues/tool"
-            },
-            "published-time": "2026-12-16T16:22:03+00:00"
         },
         {
             "name": "drupal/upgrade_status",
@@ -16903,8 +16758,7 @@
     "aliases": [],
     "minimum-stability": "alpha",
     "stability-flags": {
-        "drupal/osmand_tracking": 20,
-        "drupal/tool": 5
+        "drupal/osmand_tracking": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
