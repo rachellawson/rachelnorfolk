@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d251f7ae675d534d4d1f70514caa4fe5",
+    "content-hash": "41e6fc2d2dcdb5e505ffa71fa508d233",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1251,71 +1251,6 @@
             "published-time": "2026-01-20T14:14:50+00:00"
         },
         {
-            "name": "dragonmantank/cron-expression",
-            "version": "v3.6.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/dragonmantank/cron-expression.git",
-                "reference": "4189372ffeff09bf14f731f67a9de90c7b413ebe"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/dragonmantank/cron-expression/zipball/4189372ffeff09bf14f731f67a9de90c7b413ebe",
-                "reference": "4189372ffeff09bf14f731f67a9de90c7b413ebe",
-                "shasum": ""
-            },
-            "require": {
-                "php": "^8.2|^8.3|^8.4|^8.5"
-            },
-            "replace": {
-                "mtdowling/cron-expression": "^1.0"
-            },
-            "require-dev": {
-                "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.31",
-                "phpunit/phpunit": "^11.5.43 || ^12.4"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "3.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Cron\\": "src/Cron/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Chris Tankersley",
-                    "email": "chris@ctankersley.com",
-                    "homepage": "https://github.com/dragonmantank"
-                }
-            ],
-            "description": "CRON for PHP: Calculate the next or previous run date and determine if a CRON expression is due",
-            "keywords": [
-                "cron",
-                "schedule"
-            ],
-            "support": {
-                "issues": "https://github.com/dragonmantank/cron-expression/issues",
-                "source": "https://github.com/dragonmantank/cron-expression/tree/v3.6.1"
-            },
-            "funding": [
-                {
-                    "url": "https://github.com/dragonmantank",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-10-19T17:53:57+00:00",
-            "published-time": "2026-10-19T17:54:31+00:00"
-        },
-        {
             "name": "drupal/admin_toolbar",
             "version": "3.8.0",
             "source": {
@@ -2167,218 +2102,6 @@
             "published-time": "2026-08-11T23:32:27+00:00"
         },
         {
-            "name": "drupal/eca",
-            "version": "3.1.12",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/eca.git",
-                "reference": "3.1.12"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/eca-3.1.12.zip",
-                "reference": "3.1.12",
-                "shasum": "11dae7526d6dde08fe1c15985d1eed1bda0a6e16"
-            },
-            "require": {
-                "dragonmantank/cron-expression": "^3.1",
-                "drupal/core": "^11.3 || ^12.0",
-                "drupal/modeler_api": "^1.1",
-                "ext-json": "*",
-                "php": ">=8.3"
-            },
-            "require-dev": {
-                "drupal/eca_endpoint": "*",
-                "drupal/eca_misc": "*",
-                "drupal/eca_render": "*",
-                "drupal/modeler": "^1.0",
-                "drupal/modeler_api": "*",
-                "drupal/project_browser": "^2.1.6"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.1.12",
-                    "datestamp": "1797242077",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "boromino",
-                    "homepage": "https://www.drupal.org/user/859722"
-                },
-                {
-                    "name": "danielspeicher",
-                    "homepage": "https://www.drupal.org/user/3621778"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                }
-            ],
-            "description": "Event, Conditions, Actions - powerful, versatile, and user-friendly rules engine for Drupal",
-            "homepage": "https://www.drupal.org/project/eca",
-            "keywords": [
-                "Access control",
-                "Actively maintained"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/eca",
-                "issues": "https://drupal.org/project/issues/eca"
-            },
-            "published-time": "2026-12-14T09:53:16+00:00"
-        },
-        {
-            "name": "drupal/eca_starterkit",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/eca_starterkit.git",
-                "reference": "bf9a69e884241825034a36c8e059a0c9d68228a9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feca_starterkit/repository/archive.zip?sha=bf9a69e884241825034a36c8e059a0c9d68228a9",
-                "reference": "bf9a69e884241825034a36c8e059a0c9d68228a9",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/eca": "^3.1",
-                "drupal/eca_tamper": "^2.0",
-                "drupal/eca_tool": "^1.0",
-                "drupal/modeler": "^1.0",
-                "drupal/modeler_api": "^1.1"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "This recipe provides a quick-start setup for ECA with the recommended models being downloaded and installed.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/eca_starterkit/-/tree/1.0.0"
-            },
-            "time": "2026-03-20T12:37:48+00:00",
-            "published-time": "2026-08-21T11:09:54+00:00"
-        },
-        {
-            "name": "drupal/eca_tamper",
-            "version": "2.0.11",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/eca_tamper.git",
-                "reference": "2.0.11"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/eca_tamper-2.0.11.zip",
-                "reference": "2.0.11",
-                "shasum": "e71106d50826f6886851dded4d71bd8274be84f5"
-            },
-            "require": {
-                "drupal/core": "^10.4 || ^11 || ^12",
-                "drupal/eca": "^2.1||^3.0",
-                "drupal/tamper": "^1.0",
-                "php": ">=8.1"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.0.11",
-                    "datestamp": "1788337435",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "danielspeicher",
-                    "homepage": "https://www.drupal.org/user/3621778"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                }
-            ],
-            "description": "Integrate ECA with the tamper module and its plugins available as actions.",
-            "homepage": "https://www.drupal.org/project/eca_tamper",
-            "keywords": [
-                "Actively maintained",
-                "Automation"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/eca_tamper",
-                "issues": "https://drupal.org/project/issues/eca_tamper"
-            },
-            "published-time": "2026-09-02T08:23:35+00:00"
-        },
-        {
-            "name": "drupal/eca_tool",
-            "version": "1.0.0-beta3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/eca_tool.git",
-                "reference": "1.0.0-beta3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/eca_tool-1.0.0-beta3.zip",
-                "reference": "1.0.0-beta3",
-                "shasum": "08cc36555e407e0c6a86e3e203c44f145f0def2e"
-            },
-            "require": {
-                "drupal/core": "^11.3 || ^12",
-                "drupal/eca": "^3.0",
-                "drupal/tool": "^1.0.0-beta12",
-                "php": ">=8.3"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.0-beta3",
-                    "datestamp": "1792585201",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                }
-            ],
-            "description": "Integrate ECA with the Tool API module.",
-            "homepage": "https://www.drupal.org/project/eca_tool",
-            "keywords": [
-                "Actively maintained"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/eca_tool",
-                "issues": "https://drupal.org/project/issues/eca_tool"
-            },
-            "published-time": "2026-10-21T12:19:41+00:00"
-        },
-        {
             "name": "drupal/environment_indicator",
             "version": "4.0.25",
             "source": {
@@ -2781,141 +2504,6 @@
                 "issues": "https://www.drupal.org/project/issues/geofield_map"
             },
             "published-time": "2026-12-06T19:14:38+00:00"
-        },
-        {
-            "name": "drupal/gin",
-            "version": "5.0.16",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gin.git",
-                "reference": "5.0.16"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin-5.0.16.zip",
-                "reference": "5.0.16",
-                "shasum": "e6f6d582ccab1f3a5012afcd0a673a1ddaa67312"
-            },
-            "require": {
-                "drupal/core": "^11.2",
-                "drupal/gin_toolbar": "^3.0"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "5.0.16",
-                    "datestamp": "1791998634",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "scripts": {
-                "phpcs": [
-                    "phpcs -s --runtime-set ignore_warnings_on_exit 1 --runtime-set ignore_errors_on_exit 0 'web/modules/custom'"
-                ]
-            },
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Sascha Eggenberger (saschaeggi)",
-                    "homepage": "https://www.drupal.org/u/saschaeggi",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "saschaeggi",
-                    "homepage": "https://www.drupal.org/user/1999056"
-                }
-            ],
-            "description": "For a better Admin and Content Editor Experience.",
-            "homepage": "https://www.drupal.org/project/gin",
-            "keywords": [
-                "Actively maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/gin",
-                "issues": "https://www.drupal.org/project/issues/gin"
-            },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/saschaeggi"
-                },
-                {
-                    "type": "other",
-                    "url": "https://paypal.me/saschaeggi"
-                }
-            ],
-            "published-time": "2026-10-14T15:17:27+00:00"
-        },
-        {
-            "name": "drupal/gin_toolbar",
-            "version": "3.0.3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gin_toolbar.git",
-                "reference": "3.0.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-3.0.3.zip",
-                "reference": "3.0.3",
-                "shasum": "ee766c18f50de9ab6f616a7543bccde67abfd2cd"
-            },
-            "require": {
-                "drupal/core": "^11.2"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "3.0.3",
-                    "datestamp": "1768553642",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Sascha Eggenberger (saschaeggi)",
-                    "homepage": "https://www.drupal.org/u/saschaeggi",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "saschaeggi",
-                    "homepage": "https://www.drupal.org/user/1999056"
-                }
-            ],
-            "description": "Gin Toolbar for Frontend use",
-            "homepage": "https://www.drupal.org/project/gin_toolbar",
-            "keywords": [
-                "Administration tools",
-                "Drupal"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/gin_toolbar",
-                "issues": "https://www.drupal.org/project/issues/gin_toolbar"
-            },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/saschaeggi"
-                },
-                {
-                    "type": "other",
-                    "url": "https://paypal.me/saschaeggi"
-                }
-            ],
-            "published-time": "2026-01-16T08:53:56+00:00"
         },
         {
             "name": "drupal/image_widget_crop",
@@ -3377,125 +2965,6 @@
                 "docs": "https://www.drupal.org/docs/8/modules/metatag"
             },
             "published-time": "2026-12-01T11:49:14+00:00"
-        },
-        {
-            "name": "drupal/modeler",
-            "version": "1.0.9",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/modeler.git",
-                "reference": "1.0.9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/modeler-1.0.9.zip",
-                "reference": "1.0.9",
-                "shasum": "65bd165343bfaa05f9da0c1944e5bbc6c0f630dd"
-            },
-            "require": {
-                "drupal/core": "^11.3 || ^12.0",
-                "drupal/modeler_api": "^1.1.7",
-                "php": ">=8.3"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.9",
-                    "datestamp": "1789807472",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "boromino",
-                    "homepage": "https://www.drupal.org/user/859722"
-                },
-                {
-                    "name": "danielspeicher",
-                    "homepage": "https://www.drupal.org/user/3621778"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                }
-            ],
-            "description": "A modern, React Flow based modeler for Drupal that integrates into Modeler API and supports platforms like ECA, AI Agents, etc.",
-            "homepage": "https://www.drupal.org/project/modeler",
-            "keywords": [
-                "Actively maintained",
-                "Administration tools"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/modeler",
-                "issues": "https://drupal.org/project/issues/modeler"
-            },
-            "published-time": "2026-09-19T08:43:45+00:00"
-        },
-        {
-            "name": "drupal/modeler_api",
-            "version": "1.1.9",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/modeler_api.git",
-                "reference": "1.1.9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/modeler_api-1.1.9.zip",
-                "reference": "1.1.9",
-                "shasum": "027d26e3365e6a0ca8987f0c63d1d6c91550c6ec"
-            },
-            "require": {
-                "drupal/core": "^11.3 || ^12.0",
-                "php": ">=8.3"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.1.9",
-                    "datestamp": "1796640048",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "benjifisher",
-                    "homepage": "https://www.drupal.org/user/683300"
-                },
-                {
-                    "name": "cosmicdreams",
-                    "homepage": "https://www.drupal.org/user/42579"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                }
-            ],
-            "description": "Provides an API for modules to use modelers like BPMN.iO",
-            "homepage": "https://www.drupal.org/project/modeler_api",
-            "keywords": [
-                "Actively maintained",
-                "Developer tools"
-            ],
-            "support": {
-                "source": "https://drupal.org/project/modeler_api",
-                "issues": "https://drupal.org/project/issues/modeler_api"
-            },
-            "published-time": "2026-12-07T10:40:27+00:00"
         },
         {
             "name": "drupal/noreqnewpass",
@@ -4256,17 +3725,17 @@
         },
         {
             "name": "drupal/tool",
-            "version": "1.0.0-beta12",
+            "version": "1.0.0-rc1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/tool.git",
-                "reference": "1.0.0-beta12"
+                "reference": "1.0.0-rc1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/tool-1.0.0-beta12.zip",
-                "reference": "1.0.0-beta12",
-                "shasum": "cb3fa3b0aab7d3ee59c4c09cfd8b68cc04f7cd48"
+                "url": "https://ftp.drupal.org/files/projects/tool-1.0.0-rc1.zip",
+                "reference": "1.0.0-rc1",
+                "shasum": "8ec946573e122996429aacf2360330f0ac75b547"
             },
             "require": {
                 "drupal/core": "^10.5 || ^11",
@@ -4279,11 +3748,11 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.0.0-beta12",
-                    "datestamp": "1792530025",
+                    "version": "1.0.0-rc1",
+                    "datestamp": "1797438145",
                     "security-coverage": {
                         "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
+                        "message": "RC releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -4331,7 +3800,7 @@
                 "source": "https://drupal.org/project/tool",
                 "issues": "https://drupal.org/project/issues/tool"
             },
-            "published-time": "2026-10-20T21:00:04+00:00"
+            "published-time": "2026-12-16T16:22:03+00:00"
         },
         {
             "name": "drupal/upgrade_status",
@@ -17434,7 +16903,8 @@
     "aliases": [],
     "minimum-stability": "alpha",
     "stability-flags": {
-        "drupal/osmand_tracking": 20
+        "drupal/osmand_tracking": 20,
+        "drupal/tool": 5
     },
     "prefer-stable": true,
     "prefer-lowest": false,

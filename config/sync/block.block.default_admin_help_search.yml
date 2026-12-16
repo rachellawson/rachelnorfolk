@@ -1,4 +1,4 @@
-uuid: a2589bb3-e9b4-4cd5-ae07-e7112ebacb79
+uuid: 5e224042-c318-48db-8db9-029e61038b90
 langcode: en
 status: true
 dependencies:
@@ -6,12 +6,14 @@ dependencies:
     - search
     - system
   theme:
-    - claro
+    - default_admin
   enforced:
     config:
       - search.page.help_search
-id: claro_help_search
-theme: claro
+_core:
+  default_config_hash: kuhfNtXi2NKG8kbwq7tb2LT4BFq5-0PsCYb4FMxDhs8
+id: default_admin_help_search
+theme: default_admin
 region: help
 weight: -4
 provider: null

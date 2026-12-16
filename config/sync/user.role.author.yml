@@ -25,7 +25,6 @@ dependencies:
     - redirect
     - system
     - taxonomy
-    - toolbar
     - xmlsitemap
 id: author
 label: Author
@@ -38,7 +37,6 @@ permissions:
   - 'access site in maintenance mode'
   - 'access site reports'
   - 'access taxonomy overview'
-  - 'access toolbar'
   - 'access user profiles'
   - 'administer comments'
   - 'administer menu'

@@ -1,15 +1,15 @@
-uuid: b92eab3c-3a75-4372-9090-0ba988adb507
+uuid: 7ff801b8-8678-44f2-8221-d523d8e37aae
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - claro
+    - default_admin
 _core:
-  default_config_hash: QTwkfDaGeBUk6aerktJBDXso4fCsqLTQOuWKXE1xMPU
-id: claro_content
-theme: claro
+  default_config_hash: A0bSgTfhz7M_3ljjCoyrdKWwh-8s_9VsLVJzb4fzE3c
+id: default_admin_content
+theme: default_admin
 region: content
 weight: 0
 provider: null

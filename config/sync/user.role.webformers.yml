@@ -9,13 +9,11 @@ dependencies:
     - filter
     - node
     - path
-    - toolbar
 id: webformers
 label: Webformers
 weight: 4
 is_admin: null
 permissions:
-  - 'access toolbar'
   - 'create url aliases'
   - 'delete own files'
   - 'use text format restricted_html'
