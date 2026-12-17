@@ -281,7 +281,7 @@ display:
               date_format: long
               custom_date_format: ''
             time_diff:
-              enabled: true
+              enabled: false
               future_format: '@interval hence'
               past_format: '@interval ago'
               granularity: 2
@@ -380,14 +380,14 @@ display:
           entity_source: __base_table
           name_field: ''
           leaflet_tooltip:
-            value: altitude
+            value: created
             options: '{"permanent":false,"direction":"center"}'
           leaflet_popup:
             value: ''
             view_mode: default
             options: '{"maxWidth":"300","minWidth":"50","autoPan":true}'
           leaflet_map: osm-landscape
-          height: '600'
+          height: '700'
           height_unit: px
           hide_empty_map: false
           disable_wheel: false
